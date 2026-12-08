@@ -90,13 +90,13 @@ Every fix in the Boot doctor is measured over your next starts. If it did not he
 
 ```mermaid
 flowchart LR
-    S([Scan - read only]) --> E[Explain in plain words]
-    E --> Y{You choose}
-    Y -->|Fix| J[(Journal: old value saved)]
-    J --> C[Change applied]
-    C --> M[Measured afterwards]
-    M -->|did not help| U[Undo offered]
-    C -.->|any time| U
+    S(["Scan, read only"]) --> E["Explain in plain words"]
+    E --> Y{"You choose"}
+    Y -->|"Fix"| J[("Journal keeps the old value")]
+    J --> C["Change applied"]
+    C --> M["Measured afterwards"]
+    M -->|"did not help"| U["Undo offered"]
+    C -.->|"any time"| U
 ```
 
 <details>
