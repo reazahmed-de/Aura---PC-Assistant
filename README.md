@@ -73,6 +73,9 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 <td colspan="2"><img src="docs/screenshots/shield.png" alt="Aura Shield page: ads, trackers and YouTube ads blocked today, filter lists, per-site pause"><br><sub><b>Aura Shield</b> - ads, trackers and YouTube ads blocked in every browser, with a per-site pause and Speed switches.</sub></td>
 </tr>
 <tr>
+<td colspan="2"><img src="docs/screenshots/shield-extras.png" alt="Shield extras: Speed switches (instant links, no autoplay videos, YouTube light, heavy tab warning), sponsor skip, zap anything, sponsored posts, ads in apps, self-healing, AI helper"><br><sub><b>Shield extras</b> - Speed for every site, sponsor skip, zap anything, sponsored-post hiding and self-healing fixes.</sub></td>
+</tr>
+<tr>
 <td colspan="2"><img src="docs/screenshots/history-proof.png" alt="History page: what changed since Aura started, every scan, and undo"><br><sub><b>History</b> - what improved since Aura started, every scan, and <b>Undo everything Aura did</b>.</sub></td>
 </tr>
 </table>
