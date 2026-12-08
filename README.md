@@ -60,12 +60,16 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 | 🗂️ | **Storage** | Safe junk cleaning every hour, big and duplicate files (to the Recycle Bin only). |
 | 🌡️ | **Power & cooling** | Smart cooling on any brand, battery health over months, efficient turbo. |
 | 👀 | **Change watch** | Tells you the moment an app adds itself to startup, a service, a task or your browser. Keep it, or undo it. |
+| 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. No extension needed. Pause it per site, or switch it off in one click. |
 | 🛡️ | **Security** | Encrypted DNS, risky leftovers, broken registry entries with a provable fault - never "registry cleaning". |
 
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/boot-doctor.png" alt="Boot doctor: phases of the last start, trend of the last 10 starts and one-click fixes"><br><sub><b>Boot doctor</b> - the last start split into phases, the trend of the last 10, and what to do about it.</sub></td>
 <td width="50%"><img src="docs/screenshots/power-cooling.png" alt="Power page with smart cooling and power fixes"><br><sub><b>Power & cooling</b> - live temperatures, smart cooling that never slows the app you are using.</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="docs/screenshots/shield.png" alt="Aura Shield page: ads, trackers and YouTube ads blocked today, filter lists, per-site pause"><br><sub><b>Aura Shield</b> - ads, trackers and YouTube ads blocked in every browser, with a per-site pause.</sub></td>
 </tr>
 <tr>
 <td colspan="2"><img src="docs/screenshots/history-proof.png" alt="History page: what changed since Aura started, every scan, and undo"><br><sub><b>History</b> - what improved since Aura started, every scan, and <b>Undo everything Aura did</b>.</sub></td>
@@ -123,7 +127,7 @@ Before every change Aura writes a journal entry with the old value - registry va
 <summary><b>What runs in the background</b></summary>
 <br>
 
-One small native helper (about 5-9 MB, ~0.05% of one CPU core) handles smart cooling, the background tamer, game detection, change watch and a light 30-second recorder for "This week". Auto-clean runs hourly, autopilot every 6 hours with safe, undoable fixes only. Everything pauses while you play.
+One small native helper (about 5-9 MB, ~0.05% of one CPU core) handles smart cooling, the background tamer, game detection, change watch and a light 30-second recorder for "This week". Auto-clean runs hourly, autopilot every 2 hours with safe, undoable fixes only. Everything pauses while you play.
 
 </details>
 
@@ -161,6 +165,12 @@ No. Registry "cleaning" does not make Windows faster and can break apps. Aura on
 <summary><b>Can I undo everything?</b></summary>
 <br>
 Yes - each change individually in History, or all at once with <b>Undo everything Aura did</b>. Cleaned junk files are the only exception: they were junk.
+</details>
+
+<details>
+<summary><b>How does Aura Shield work, and is it safe?</b></summary>
+<br>
+Shield is a small filter that runs only on your PC (127.0.0.1). Browsers reach it through a Windows proxy setting, and it uses a certificate made only for your PC so it can filter secure pages. Banking, payment, government and sign-in pages skip the filter. If Shield stops, your internet keeps working without it. Switching it off removes the proxy setting, the certificate and the Firefox setting again. Nothing you browse leaves your PC.
 </details>
 
 <details>
