@@ -60,7 +60,8 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 | 🗂️ | **Storage** | Safe junk cleaning every hour, big and duplicate files (to the Recycle Bin only). |
 | 🌡️ | **Power & cooling** | Smart cooling on any brand, battery health over months, efficient turbo. |
 | 👀 | **Change watch** | Tells you the moment an app adds itself to startup, a service, a task or your browser. Keep it, or undo it. |
-| 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. No extension needed. Pause it per site, or switch it off in one click. |
+| 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. Skips sponsor segments in videos and hides sponsored posts. No extension needed. Pause it per site, or switch it off in one click. |
+| 🏎️ | **Shield Speed** | Faster browsing on any site: links open almost instantly, videos stop autoplaying, YouTube picks formats your PC plays without strain, and Aura warns you about a background tab that eats your CPU. |
 | 🛡️ | **Security** | Encrypted DNS, risky leftovers, broken registry entries with a provable fault - never "registry cleaning". |
 
 <table>
@@ -69,7 +70,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 <td width="50%"><img src="docs/screenshots/power-cooling.png" alt="Power page with smart cooling and power fixes"><br><sub><b>Power & cooling</b> - live temperatures, smart cooling that never slows the app you are using.</sub></td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/screenshots/shield.png" alt="Aura Shield page: ads, trackers and YouTube ads blocked today, filter lists, per-site pause"><br><sub><b>Aura Shield</b> - ads, trackers and YouTube ads blocked in every browser, with a per-site pause.</sub></td>
+<td colspan="2"><img src="docs/screenshots/shield.png" alt="Aura Shield page: ads, trackers and YouTube ads blocked today, filter lists, per-site pause"><br><sub><b>Aura Shield</b> - ads, trackers and YouTube ads blocked in every browser, with a per-site pause and Speed switches.</sub></td>
 </tr>
 <tr>
 <td colspan="2"><img src="docs/screenshots/history-proof.png" alt="History page: what changed since Aura started, every scan, and undo"><br><sub><b>History</b> - what improved since Aura started, every scan, and <b>Undo everything Aura did</b>.</sub></td>
@@ -85,6 +86,8 @@ Aura shows real numbers, measured on real PCs - and so does this page.
 <p align="center"><img src="docs/assets/chart-boot-phases.svg" alt="Where 49 seconds of a real start went: BIOS 8.6 s, Windows starting 20.2 s, sign-in 4.4 s, apps settling 15.6 s" width="760"></p>
 <p align="center"><img src="docs/assets/chart-scan-time.svg" alt="Full health scan: 202 s in v1.0.8.12, 23 s in v1.0.8.13, 11 s in v1.0.9" width="760"></p>
 <p align="center"><img src="docs/assets/chart-footprint.svg" alt="Background helper memory: 66-160 MB before, 5-9 MB now" width="760"></p>
+
+Shield Speed was measured in a real Chromium browser: with **Instant links**, a click on a link loaded the page in **18 ms instead of 626 ms**. On a PC without hardware video decoding, **YouTube light** used about **26-29% less CPU**.
 
 Every fix in the Boot doctor is measured over your next starts. If it did not help, Aura says so and offers to undo it.
 
@@ -171,6 +174,12 @@ Yes - each change individually in History, or all at once with <b>Undo everythin
 <summary><b>How does Aura Shield work, and is it safe?</b></summary>
 <br>
 Shield is a small filter that runs only on your PC (127.0.0.1). Browsers reach it through a Windows proxy setting, and it uses a certificate made only for your PC so it can filter secure pages. Banking, payment, government and sign-in pages skip the filter. If Shield stops, your internet keeps working without it. Switching it off removes the proxy setting, the certificate and the Firefox setting again. Nothing you browse leaves your PC.
+</details>
+
+<details>
+<summary><b>Does Shield Speed change how websites work?</b></summary>
+<br>
+No. Instant links only loads a page early when you hover over a link to the same site, and never for sign-out, cart, checkout or download links. A video that stopped autoplaying still plays when you click it. YouTube light changes nothing on PCs whose graphics chip already plays the video efficiently. Each of the four Speed switches can be turned off on its own, or for one site.
 </details>
 
 <details>
